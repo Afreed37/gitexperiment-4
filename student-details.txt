@@ -1,0 +1,4 @@
+NAME: afreed
+USN: 1GC25CS037
+SECTION: B
+YEAR: 2nd
